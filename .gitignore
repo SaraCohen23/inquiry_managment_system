@@ -48,3 +48,15 @@ Thumbs.db
 *.mov
 *.wmv
 
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+.class
