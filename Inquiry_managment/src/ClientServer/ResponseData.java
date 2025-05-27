@@ -18,14 +18,14 @@ public class ResponseData implements Serializable {
     }
 
     public void Print() {
-        System.out.print("massage: " + massage + " status: " + status );
+        System.out.print(" status: " + status+"massage: " + massage  );
         if(result!=null){
             System.out.println(" result: ");
         for (Object obj : result) {
             if (obj instanceof Inquiry inquiry) {
                 System.out.println(inquiry.getData());
             } else {
-                System.out.println("Not an Inquiry object: " + obj);
+                System.out.println( obj);
             }
         }
         }
